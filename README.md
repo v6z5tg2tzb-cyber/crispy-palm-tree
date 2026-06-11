@@ -1,1 +1,0 @@
-# crispy-palm-tree
